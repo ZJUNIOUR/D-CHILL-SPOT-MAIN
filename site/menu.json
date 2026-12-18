@@ -1,0 +1,2520 @@
+{
+  "categories": [
+    "CHICKEN",
+    "BEEF",
+    "GOAT",
+    "Fish",
+    "Vegetarian",
+    "SIDES",
+    "BEVERAGES",
+    "ALCOHOL",
+    "SPECIALS",
+    "Food Truck",
+    "Catering",
+    "Seasonal products",
+    "Desert",
+    "Sandwiches/Wrap",
+    "Salads",
+    "Patty",
+    "Other"
+  ],
+  "groups": {
+    "Ackee & Saltfish Size": {
+      "min": 0,
+      "max": 0,
+      "options": {
+        "Large": 0.0
+      }
+    },
+    "Add Coco Bread": {
+      "min": 0,
+      "max": 0,
+      "options": {
+        "Coco Bread": 3.24
+      }
+    },
+    "Bak Food Juice Flavors": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Lychee": 0.0,
+        "Tamarind": 0.0,
+        "Naeseberry": 0.0,
+        "Pink Guava": 0.0,
+        "June Plum": 0.0,
+        "Island Punch": 0.08,
+        "Fruit Punch": 0.0,
+        "Soursop": 0.0,
+        "Sweetsop": 0.0,
+        "Otaheite Apple": 0.0
+      }
+    },
+    "Chicken Types": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Curry": 0.0,
+        "Brown Stew": 0.0,
+        "Jerk": 0.0
+      }
+    },
+    "Combo": {
+      "min": 0,
+      "max": 0,
+      "options": {
+        "Fries W/ Organic Mango Drink (12 Oz)": 4.0,
+        "Fries W/ Organic Strawberry Drink (12 Oz)": 4.0,
+        "Fries W/ Homestyle Pineapple Lemonade (12 Oz)": 4.0,
+        "Fries W/ Homestyle Regular Lemonade (12 Oz)": 4.0,
+        "Fries W/Homemade Pink Lemonade 12oz": 4.0
+      }
+    },
+    "Drink Flavors": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Mango Lemonade 12oz": 0.99,
+        "Homemade Pineapple Lemonade 12oz": 0.99,
+        "Strawberry 12oz": 0.99,
+        "Homemade Regular Lemonade 12oz": 0.99,
+        "No Drink": 0.0,
+        "Blue Raspberry 12 oz": 0.99
+      }
+    },
+    "Drink Upgrades": {
+      "min": 0,
+      "max": 1,
+      "options": {
+        "Upgraded To 16 Oz Cup": 0.5,
+        "Upgraded To 32 Oz Cup": 1.19
+      }
+    },
+    "Flavor": {
+      "min": 0,
+      "max": 0,
+      "options": {
+        "Regular": 0.0,
+        "Pineapple": 0.0,
+        "Pink": 0.0,
+        "Strawberry": 0.0,
+        "Blue Rasperry": 0.0,
+        "Mango": 0.0
+      }
+    },
+    "Fusion Type": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Jerk": 0.0,
+        "Curry": 0.0,
+        "Butter": 0.0
+      }
+    },
+    "Meal Add Ons": {
+      "min": 0,
+      "max": 0,
+      "options": {
+        "Extra Gravy On Meal": 0.25,
+        "Extra Sauce On Side": 0.75
+      }
+    },
+    "Mixed Meal Chicken Types": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Jerk": 0.0,
+        "Curry": 0.0,
+        "Brown Stew": 0.0,
+        "Fried": 0.0
+      }
+    },
+    "Patty Add Ons": {
+      "min": 0,
+      "max": 0,
+      "options": {
+        "Add Cheese": 0.75
+      }
+    },
+    "Shrimp Type": {
+      "min": 1,
+      "max": 0,
+      "options": {
+        "Curry": 0.0,
+        "Steamed": 0.0,
+        "Jerk": 0.0,
+        "Fried": 0.0,
+        "Escovitch": 0.0,
+        "Butter": 0.0
+      }
+    },
+    "Side Chicken": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Curry": 0.0,
+        "Brown Stew": 0.0,
+        "Fried": 0.0
+      }
+    },
+    "Sides": {
+      "min": 3,
+      "max": 5,
+      "options": {
+        "Rice And Peas": 0.0,
+        "Cabbage": 0.0,
+        "Plantains": 1.99,
+        "Mac": 1.99,
+        "Fries": 1.99,
+        "Callalloo": 1.99,
+        "Plain Rice": 0.0,
+        "Tomato": 0.0,
+        "Festival": 1.99,
+        "Breadfruit": 1.99,
+        "Guango Peas/Pigeon Peas": 0.0,
+        "YUCA Fries": 1.99,
+        "Tostones": 1.99
+      }
+    },
+    "Sides For Everything Mi Want": {
+      "min": 3,
+      "max": 3,
+      "options": {
+        "Jamaican Rice And Peas": 0.0,
+        "Plain White Rice": 0.0,
+        "Steamed Cabbage": 0.0,
+        "Fried Sweet Plantains": 0.0,
+        "Homestyle Mac & Cheese": 0.0,
+        "Seasoned Fries": 0.0,
+        "Steamed Callaloo": 0.0,
+        "Sliced Fresh Tomatoes": 0.0,
+        "Jamaican Fried Festival": 0.0,
+        "Jamican Fried Breadfruit": 0.0
+      }
+    },
+    "Style": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Steam": 0.0,
+        "Curry": 0.0
+      }
+    },
+    "Type Snapper": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Escovitch": 0.0,
+        "Fried": 0.0,
+        "Steam": 0.0,
+        "Brown Stew": 0.0,
+        "Jerk": 0.0,
+        "Curry": 0.0
+      }
+    },
+    "WING Type": {
+      "min": 1,
+      "max": 1,
+      "options": {
+        "Jerk": 0.0,
+        "Fried": 0.0,
+        "Esco": 0.0
+      }
+    }
+  },
+  "items": [
+    {
+      "name": "Fried Chicken Meal",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small": 13.79,
+        "Large": 16.79
+      }
+    },
+    {
+      "name": "Curry Chicken Meal",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small": 13.49,
+        "Large": 16.49
+      }
+    },
+    {
+      "name": "HOMESTYLE Brown Stew Chicken Meal",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small": 13.49,
+        "Large": 16.49
+      }
+    },
+    {
+      "name": "Jerk Chicken Meal",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small White Meat": 14.39,
+        "Large White Meat": 17.39,
+        "Small Dark Meat": 13.49,
+        "Large Dark Meat": 16.49
+      }
+    },
+    {
+      "name": "OXTAIL",
+      "categories": [
+        "BEEF"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small": 21.5,
+        "Large": 26.5
+      }
+    },
+    {
+      "name": "Jerk WINGS",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ],
+      "sizes": {
+        "Small 6": 9.19,
+        "Large 12": 17.36
+      }
+    },
+    {
+      "name": "Ripe Plantains per 5",
+      "price": 3.9,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "CURRY CHICKEN  PATTY",
+      "price": 4.21,
+      "categories": [
+        "CHICKEN",
+        "Patty"
+      ],
+      "groups": [
+        "Patty Add Ons"
+      ]
+    },
+    {
+      "name": "JAMAICAN D&G SODA",
+      "price": 2.08,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "WATER",
+      "price": 1.26,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Lemonade (small)",
+      "price": 1.99,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": [
+        "Flavor"
+      ]
+    },
+    {
+      "name": "Snapper Meal",
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Type Snapper",
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small 3/4-1lb": 26.0,
+        "Medium 1-1.5lb": 29.0,
+        "Large 1.5-2lb": 36.0,
+        "Xtra Lrg 2-2.5lb": 46.0,
+        "XXL 3.5-4.5lb": 69.0
+      }
+    },
+    {
+      "name": "Tropical Rythm",
+      "price": 2.86,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Shrimp Meal",
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Shrimp Type",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small": 16.49,
+        "Large": 20.99
+      }
+    },
+    {
+      "name": "Ackee & Saltfish Meal",
+      "price": 25.49,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Ackee & Saltfish Size",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Rice & Peas (beans)",
+      "price": 4.16,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Steam Cabbage",
+      "price": 3.99,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Gatorade Large",
+      "price": 2.6,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jamaican Ginger Beer",
+      "price": 2.44,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Red Bull",
+      "price": 2.99,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Curry Goat",
+      "categories": [
+        "GOAT"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small": 20.19,
+        "Large": 25.99
+      }
+    },
+    {
+      "name": "Seasoned Fries (small)",
+      "price": 3.99,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "TING",
+      "price": 2.34,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jerk Chicken 1/4 Dark",
+      "price": 8.84,
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Mixed Meal Chicken",
+      "price": 3.9,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": [
+        "Mixed Meal Chicken Types"
+      ]
+    },
+    {
+      "name": "Jerk Chicken Sandwich",
+      "price": 9.99,
+      "categories": [
+        "Sandwiches/Wrap",
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Side Oxtail",
+      "price": 19.39,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Side Goat",
+      "price": 17.0,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Sauce",
+      "price": 1.04,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Veggie Delight (LARGE)",
+      "price": 15.99,
+      "categories": [
+        "Vegetarian"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Macaroni and Cheese",
+      "price": 4.16,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Escovitch Wings",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ],
+      "sizes": {
+        "Small 6": 9.89,
+        "Large 12": 17.99
+      }
+    },
+    {
+      "name": "Jerk Chiken 1/4 White Meat",
+      "price": 9.79,
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Fried Wings",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ],
+      "sizes": {
+        "Small 6": 9.0,
+        "Large 12": 17.0
+      }
+    },
+    {
+      "name": "Steam Callaloo",
+      "price": 4.99,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jerk Chicken And Bread",
+      "price": 8.29,
+      "categories": [
+        "CHICKEN",
+        "SPECIALS"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Hot Dolla Chicken",
+      "price": 7.48,
+      "categories": [
+        "SPECIALS"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Chicken Types"
+      ]
+    },
+    {
+      "name": "Mixed Meal Goat",
+      "price": 9.1,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Mint Tea",
+      "price": 2.18,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Grey Goose",
+      "price": 9.36,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Ciroc",
+      "price": 8.43,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jose Cuervo",
+      "price": 8.11,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Tito",
+      "price": 8.84,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Crown Royal",
+      "price": 8.32,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Hennessey",
+      "price": 9.36,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Campari",
+      "price": 8.43,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Pernod",
+      "price": 8.11,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Appleton Estate Jamaican Rum",
+      "price": 10.0,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Patron",
+      "price": 11.44,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jamaican Sunrise",
+      "price": 9.77,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Chicken Soup",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [],
+      "sizes": {
+        "Medium 16 Oz": 7.59,
+        "Large 32 Oz": 11.39
+      }
+    },
+    {
+      "name": "Jamaican Glow",
+      "price": 9.5,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Full House Patty",
+      "price": 6.24,
+      "categories": [
+        "BEEF",
+        "Patty"
+      ],
+      "groups": [
+        "Add Coco Bread"
+      ]
+    },
+    {
+      "name": "Aristocrat",
+      "price": 5.09,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "LIT",
+      "price": 10.82,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jack Daniels",
+      "price": 8.11,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Side Shrimp",
+      "price": 13.26,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": [
+        "Shrimp Type"
+      ]
+    },
+    {
+      "name": "Fried Wing Meal",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small 5": 13.99,
+        "Large 10": 19.99
+      }
+    },
+    {
+      "name": "Full Pan Oxtail",
+      "price": 280.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Full Pan Rice and Peas",
+      "price": 70.29,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Full Pan Cabbage",
+      "price": 78.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/3 Pan Ripe Plantains",
+      "price": 21.63,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Full Pan Chicken",
+      "price": 124.8,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "TS LIT",
+      "price": 14.0,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jerk Chicken Salad",
+      "price": 11.4,
+      "categories": [
+        "Vegetarian",
+        "CHICKEN",
+        "Salads"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Pineapple Juice",
+      "price": 2.19,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Beer",
+      "price": 3.75,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Beermosa",
+      "price": 9.02,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Cruzan coconut rum",
+      "price": 6.76,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Specialty Drinks",
+      "price": 12.48,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "RAGGAMUFFIN",
+      "price": 11.18,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Virgin Fruit Punch",
+      "price": 5.2,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1800",
+      "price": 10.0,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Rum Cake",
+      "price": 6.24,
+      "categories": [
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Mixed Meal Shrimp",
+      "price": 8.06,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Seasoned Fries (LARGE)",
+      "price": 7.0,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Lemonade (LARGE)",
+      "price": 3.49,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": [
+        "Flavor"
+      ]
+    },
+    {
+      "name": "Harlem Wit",
+      "price": 5.15,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Can Sodas",
+      "price": 1.4,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Coconut Water",
+      "price": 2.35,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Chicken Meal Food Truck",
+      "price": 15.0,
+      "categories": [
+        "Food Truck"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Mixed Meal Wings",
+      "price": 4.16,
+      "categories": [
+        "Other"
+      ],
+      "groups": [
+        "WING Type"
+      ]
+    },
+    {
+      "name": "Jerk Chicken Wrap",
+      "price": 8.99,
+      "categories": [
+        "Sandwiches/Wrap",
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Plain Rice",
+      "price": 3.9,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "SUGAR HILL",
+      "price": 5.2,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Irish Moss",
+      "price": 3.64,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Coco Bread",
+      "price": 4.2,
+      "categories": [
+        "Food Truck",
+        "SIDES"
+      ],
+      "groups": [
+        "Patty Add Ons"
+      ]
+    },
+    {
+      "name": "Cup Of Ice (Small)",
+      "price": 0.47,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Cup Of Ice (Large)",
+      "price": 0.78,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Silver Breeze",
+      "price": 12.48,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Substitution",
+      "price": 1.99,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Bacardi",
+      "price": 7.35,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Cran Wata/Melon Wata",
+      "price": 1.75,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Water Crackers",
+      "price": 2.18,
+      "categories": [
+        "Seasonal products"
+      ],
+      "groups": [],
+      "availability": "Check availability"
+    },
+    {
+      "name": "Vita Malt",
+      "price": 2.7,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Hot Dolla Oxtail",
+      "price": 16.6,
+      "categories": [
+        "SPECIALS"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Hot Dolla Curry Goat",
+      "price": 14.89,
+      "categories": [
+        "SPECIALS"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Seagrams Gin",
+      "price": 5.41,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Fish Sandwich",
+      "price": 9.99,
+      "categories": [
+        "Sandwiches/Wrap",
+        "Fish"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Oxtail/Goat",
+      "price": 22.0,
+      "categories": [
+        "Food Truck"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Escovitch Wing Meal",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small 5": 14.49,
+        "Large 10": 20.49
+      }
+    },
+    {
+      "name": "Jerk Wing Meal",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small 5": 13.99,
+        "Large 10": 19.99
+      }
+    },
+    {
+      "name": "Bammy Per 3",
+      "price": 6.22,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Breadfruit PACK",
+      "price": 12.39,
+      "categories": [
+        "Seasonal products"
+      ],
+      "groups": []
+    },
+    {
+      "name": "BAK JUICE DRINK",
+      "price": 2.6,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": [
+        "Bak Food Juice Flavors"
+      ]
+    },
+    {
+      "name": "scotch bonnet sauce",
+      "price": 1.41,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Ginger Tea (Hot)",
+      "price": 2.99,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "House Rum Punch",
+      "price": 10.82,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "E&J",
+      "price": 7.35,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Absolut",
+      "price": 7.07,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Rum cream",
+      "price": 5.09,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Hennessey VSOP",
+      "price": 11.44,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Side Chicken",
+      "price": 9.36,
+      "categories": [
+        "Food Truck",
+        "SIDES"
+      ],
+      "groups": [
+        "Side Chicken"
+      ]
+    },
+    {
+      "name": "Shrimp Fusion Plate",
+      "price": 24.99,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Fusion Type",
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Casamigos",
+      "price": 10.6,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Don Julio",
+      "price": 11.44,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Malibu",
+      "price": 6.53,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Tru Juice",
+      "price": 3.54,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Sides",
+      "price": 4.67,
+      "categories": [
+        "Food Truck"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Hipnotiq",
+      "price": 5.41,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "DEWARS",
+      "price": 7.35,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "SPECIALTY TS",
+      "price": 15.96,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Chicken Tenders Meal (small)",
+      "price": 11.25,
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Dusse",
+      "price": 10.4,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jamaican BIGGA",
+      "price": 2.18,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jerk Chicken And Coco Bread",
+      "price": 9.69,
+      "categories": [
+        "CHICKEN",
+        "SPECIALS"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Soda/Water",
+      "price": 1.4,
+      "categories": [
+        "Food Truck"
+      ],
+      "groups": []
+    },
+    {
+      "name": "The LAST DRINK",
+      "price": 16.17,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "TEREMANA",
+      "price": 10.19,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "STRAWBERRY VODKA LEMONADE",
+      "price": 9.1,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Mixer",
+      "price": 0.52,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Burnetts",
+      "price": 5.36,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "pecan carrot cake",
+      "price": 5.2,
+      "categories": [
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Chicken Sampler MEAL (LARGE)",
+      "price": 18.99,
+      "categories": [
+        "SPECIALS"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Cup WATER",
+      "price": 0.1,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "ELECTRIC LEMONADE",
+      "price": 9.1,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Red Velvet Cake",
+      "price": 5.98,
+      "categories": [
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Beef Patty",
+      "price": 4.21,
+      "categories": [
+        "BEEF",
+        "Patty"
+      ],
+      "groups": [
+        "Patty Add Ons"
+      ]
+    },
+    {
+      "name": "Everyting Mi Want (LARGE)",
+      "price": 32.19,
+      "categories": [
+        "SPECIALS"
+      ],
+      "groups": [
+        "Sides For Everything Mi Want",
+        "Drink Upgrades",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "ARMORETTA SOUR",
+      "price": 8.11,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Festival Per 4",
+      "price": 4.21,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Raw Bammy",
+      "price": 10.82,
+      "categories": [
+        "Seasonal products"
+      ],
+      "groups": [],
+      "availability": "Check availability"
+    },
+    {
+      "name": "Homemade Juices 16oz",
+      "price": 5.72,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Dat G N J Juice",
+      "price": 18.01,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "End Of Days Rum",
+      "price": 10.6,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": [],
+      "availability": "Check availability"
+    },
+    {
+      "name": "Roots MAGNUM",
+      "price": 9.35,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Side ESCO SAUCE",
+      "price": 3.0,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "DEWARS 12",
+      "price": 8.43,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Rice And Peas",
+      "price": 40.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Chicken",
+      "price": 64.9,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Lunazul",
+      "price": 8.11,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Cabbage",
+      "price": 43.26,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Oxtail",
+      "price": 140.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Curry Goat",
+      "price": 120.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Full Pan Curry Goat",
+      "price": 227.14,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Mac N Cheese",
+      "price": 43.26,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Full Pan Mac N Cheese",
+      "price": 91.94,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Remi Martin",
+      "price": 8.11,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Smirnoff",
+      "price": 8.11,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "CHEESE CAKE",
+      "price": 5.2,
+      "categories": [
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Boom",
+      "price": 3.41,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Island Sunset",
+      "price": 16.17,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Passion and Pain",
+      "price": 11.18,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Orange Juice",
+      "price": 2.65,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Parrot Meal",
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Small": 24.91,
+        "Medium": 29.22,
+        "Large": 37.86
+      }
+    },
+    {
+      "name": "Extra Plate",
+      "price": 0.27,
+      "categories": [
+        "SPECIALS"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Shrimp & Scallop Meal",
+      "price": 28.99,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Style",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Strawberry Filled Cake",
+      "price": 5.2,
+      "categories": [
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Rum Milkshake",
+      "price": 17.3,
+      "categories": [
+        "ALCOHOL",
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Callaloo Wrap",
+      "price": 8.39,
+      "categories": [
+        "Sandwiches/Wrap",
+        "Vegetarian"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Fried Chicken Wrap",
+      "price": 9.39,
+      "categories": [
+        "Sandwiches/Wrap",
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Fried Chicken Sandwich",
+      "price": 9.99,
+      "categories": [
+        "Sandwiches/Wrap",
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Callaloo Sandwich",
+      "price": 9.39,
+      "categories": [
+        "Sandwiches/Wrap",
+        "Vegetarian"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Buttered Veggie Stew Large",
+      "price": 18.99,
+      "categories": [
+        "Vegetarian"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Ackee Loaf",
+      "price": 9.77,
+      "categories": [
+        "Sandwiches/Wrap"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Seagrams Escape/ Smirnoff",
+      "price": 3.28,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Red Wine",
+      "price": 5.41,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Chicken Tenders",
+      "price": 7.27,
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Jamaican Flu Bomb",
+      "price": 17.68,
+      "categories": [
+        "Seasonal products"
+      ],
+      "groups": [],
+      "availability": "Check availability"
+    },
+    {
+      "name": "3pc Whiting Meal (Fried)",
+      "price": 16.69,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "2 Pc Whiting With Shrimp Meal (Fried)",
+      "price": 18.99,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Seafood Extravaganza",
+      "price": 30.99,
+      "categories": [
+        "Fish",
+        "SPECIALS"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Cheesy Jerk Chicken Bowl",
+      "price": 9.89,
+      "categories": [
+        "SPECIALS"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Oxtail Full House Patty with Cocobread",
+      "price": 13.99,
+      "categories": [
+        "BEEF",
+        "Patty"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Side Whiting 3pc",
+      "price": 10.39,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Strawberry Hennessy",
+      "price": 10.4,
+      "categories": [
+        "ALCOHOL"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Apple Juice",
+      "price": 2.35,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Pink Lemonade",
+      "price": 2.34,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jerk Shrimp Wrap",
+      "price": 10.99,
+      "categories": [
+        "Sandwiches/Wrap",
+        "Fish"
+      ],
+      "groups": [
+        "Combo"
+      ]
+    },
+    {
+      "name": "Uncle Waithley's Ginger Beer",
+      "price": 4.16,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Honey Henny Wings",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Combo"
+      ],
+      "sizes": {
+        "Large": 18.5,
+        "Small": 9.88
+      }
+    },
+    {
+      "name": "Honey Henny Wing Meal",
+      "categories": [
+        "CHICKEN"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ],
+      "sizes": {
+        "Large": 18.2,
+        "Small": 14.04
+      }
+    },
+    {
+      "name": "Jerk Shrimp Salad",
+      "price": 15.99,
+      "categories": [
+        "Vegetarian",
+        "Fish",
+        "Salads"
+      ],
+      "groups": []
+    },
+    {
+      "name": "BAK Sodas",
+      "price": 2.0,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Fountain Soda Small",
+      "price": 1.89,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Fountain Soda Large",
+      "price": 2.99,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Patty & Coco Bread Combo",
+      "price": 9.69,
+      "categories": [
+        "Patty",
+        "SPECIALS"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Fried Chicken Salad",
+      "price": 10.4,
+      "categories": [
+        "CHICKEN",
+        "Salads"
+      ],
+      "groups": []
+    },
+    {
+      "name": "TS Rum Punch",
+      "price": 15.6,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Overproof Rum",
+      "price": 9.35,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Food Truck Chicken",
+      "price": 15.6,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Okra & Saltfish",
+      "price": 20.0,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Scotch Bonnet Sauce 5oz",
+      "price": 4.37,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "SUPA NATURAL DETOX",
+      "price": 35.0,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "CHEF SPECIAL SNAPPER MEAL",
+      "price": 20.28,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "2PC whiting meal (Fried)",
+      "price": 13.69,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Island Box (Jerk Chicken, Fries, Festival, Ripe Plantain)",
+      "price": 13.59,
+      "categories": [
+        "Other"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "3pc Whiting w/shrimp Meal (Fried)",
+      "price": 21.99,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Drink Upgrades",
+        "Sides",
+        "Drink Flavors"
+      ]
+    },
+    {
+      "name": "Coconut Cake",
+      "price": 6.24,
+      "categories": [
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Tropical Delight Juice",
+      "price": 2.08,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Whole Carrot Cake",
+      "price": 83.2,
+      "categories": [
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Yuca",
+      "price": 4.68,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Side Breadfruit (5 Pieces)",
+      "price": 4.99,
+      "categories": [
+        "SIDES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Rasta Pasta Full Pan",
+      "price": 127.6,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/3 Pan Cabbage",
+      "price": 19.5,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/3 Pan Chicken",
+      "price": 32.99,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/3 Pan Rice & Peas",
+      "price": 20.8,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Jamaican Seamoss",
+      "categories": [
+        "Seasonal products"
+      ],
+      "groups": [],
+      "availability": "Check availability",
+      "sizes": {
+        "32 Oz": 36.4,
+        "16 Oz": 20.8,
+        "8 Oz": 11.0
+      }
+    },
+    {
+      "name": "1/2 Pan Ripe Plantains",
+      "price": 43.26,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Gatorade Small",
+      "price": 1.5,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Lemonade Medium",
+      "price": 3.0,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "JelliMon 100% Coconut Water",
+      "price": 4.75,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "SplashJuice Drink",
+      "price": 2.35,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Mini Juice",
+      "price": 1.64,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Can Beer",
+      "price": 3.75,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Banana Pudding",
+      "price": 7.48,
+      "categories": [
+        "Desert"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Chef Special Slice Fish/Kingfish",
+      "price": 15.0,
+      "categories": [
+        "Other"
+      ],
+      "groups": [
+        "Meal Add Ons",
+        "Sides"
+      ]
+    },
+    {
+      "name": "Can Coconut Water",
+      "price": 2.65,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Red Stripe Flavored Beer",
+      "price": 5.5,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Special 12 Oz Drink",
+      "price": 0.99,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Drinks Refill 32 Oz",
+      "price": 1.99,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Drinks Refill 16 Oz",
+      "price": 1.19,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Drinks Refill 12 Oz",
+      "price": 0.79,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "100% Pure Cane Juice",
+      "price": 10.0,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Ginger, Turmeric, Lemon, Honey Shot",
+      "categories": [
+        "Seasonal products"
+      ],
+      "groups": [],
+      "sizes": {
+        "32 Oz": 36.4,
+        "16 Oz": 20.8,
+        "8 Oz": 11.0
+      }
+    },
+    {
+      "name": "Full Pan Wings",
+      "price": 140.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Wings",
+      "price": 75.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Gallon Lemonade",
+      "price": 15.0,
+      "categories": [
+        "BEVERAGES"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Pumpkin Rice",
+      "price": 45.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Callaloo Rice",
+      "price": 50.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Full Pan Callaloo Rice",
+      "price": 105.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Full Pan Pumpkin Rice",
+      "price": 95.0,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Fruit Juices",
+      "price": 2.8,
+      "categories": [
+        "Food Truck"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/3 Pan Callaloo",
+      "price": 22.5,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/2 Pan Callaloo",
+      "price": 43.75,
+      "categories": [
+        "Catering"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/3 Pan Oxtail",
+      "price": 60.0,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "1/3 Pan Wings",
+      "price": 30.0,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Island Seafood Galore",
+      "price": 34.99,
+      "categories": [
+        "Fish"
+      ],
+      "groups": [
+        "Sides"
+      ]
+    },
+    {
+      "name": "1/2 Pan Shrimp",
+      "price": 85.0,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    },
+    {
+      "name": "Sour Sop Tea",
+      "price": 2.99,
+      "categories": [
+        "Other"
+      ],
+      "groups": []
+    }
+  ]
+}

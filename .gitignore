@@ -1,0 +1,8 @@
+/MENU-DATA-VALIDATION.md
+*.xlsx
+*.zip
+/preview*.jpg
+__pycache__/
+.venv/
+.env
+.env.*

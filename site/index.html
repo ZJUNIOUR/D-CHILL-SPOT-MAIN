@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D Chill Spot • Jamaican Cuisine</title>
+<script>
+let preference
+try { preference = localStorage.theme } catch {}
+document.documentElement.dataset.theme = preference || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+</script>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="images/island.svg">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap row">
+<a class="brand" href="#home"><img src="images/island.svg" alt="">D Chill Spot</a>
+<nav><a href="#home">Home</a><a href="#menu">Menu</a></nav>
+<button id="theme" aria-label="Dark mode">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<path class="moon" d="M21 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/>
+<g class="sun"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g></svg>
+</button>
+</div></header>
+<main id="landing">
+<section class="hero"><div class="wrap">
+<div class="kicker">Authentic Jamaican Cuisine</div>
+<h1>D Chill Spot</h1>
+<p>From smoky jerk chicken to slow-cooked oxtail, enjoy a taste of Jamaica at our table.</p>
+<a class="cta" href="#menu">View our menu <span class="arrow"></span></a>
+</div></section>
+<section class="wrap preview">
+<div class="row"><h2>Explore the menu</h2><a href="#menu">Full menu <span class="arrow"></span></a></div>
+<div id="photos"></div>
+</section>
+</main>
+<main id="catalog" hidden class="wrap">
+<h1 tabindex="-1">Our menu</h1>
+<div class="bar">
+<input type="search" placeholder="Search the menu" aria-label="Search the menu">
+<select aria-label="Category"><option value="">All categories</option></select>
+</div>
+<div id="status" role="status">Loading menu…</div>
+<div id="results"></div>
+</main>
+</body></html>
+
