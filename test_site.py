@@ -1,4 +1,4 @@
-﻿from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+ï»¿from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from threading import Thread
 from functools import partial
 server = ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory='site'))
@@ -28,6 +28,24 @@ with sync_playwright() as pw:
         assert p.locator('html').get_attribute('data-theme')=='dark'
         p.click('.cta')
         p.wait_for_selector('article')
+        photos = p.locator('article img')
+        assert p.evaluate('''() => {
+            const matched = new Set()
+            for (const card of document.querySelectorAll('article')) {
+                const name = card.querySelector('h3').textContent
+                if (!menuPhotos[name]) continue
+                if (card.querySelector('img')?.getAttribute('src') !== 'images/menu/'+menuPhotos[name]) return false
+                matched.add(name)
+            }
+            return matched.size > 0 && matched.size === Object.keys(menuPhotos).length
+        }''')
+        assert photos.evaluate_all("""async images => {
+            await Promise.all(images.map(image => {
+                image.loading = 'eager'
+                return image.decode()
+            }))
+            return images.every(image => image.naturalWidth && image.width > 0)
+        }""")
         fits()
         assert '$0.00' not in p.inner_text('main#catalog')
         p.click('summary')

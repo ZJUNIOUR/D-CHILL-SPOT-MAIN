@@ -29,7 +29,7 @@ python import_menu.py "path/to/inventory-export-v2 (1).xlsx"
 
 Verify new group links and fees when changing exports. The import assumes the original column order and named continuation rows. It stops on unexpected category links or ambiguous size group counts.
 
-Replace temporary images in site/images using the same filenames. Use a wide 2:1 hero with the subject on the right and 3:2 category photos. The pictures map in app.js pairs category keys with file stems. The emblem is island.svg and the wordmark is live text in index.html.
+Replace temporary images in site/images using the same filenames. Use a wide 2:1 hero with the subject on the right and 3:2 category photos. The pictures map in app.js pairs category keys with file stems. The header and favicon use the official logo in site/images/d-chill-spot.png.
 
 ## Browser tests
 

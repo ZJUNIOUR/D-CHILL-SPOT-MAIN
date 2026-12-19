@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from collections import Counter
 from openpyxl import load_workbook
+from menu_rules import public_categories
 
 root = Path(__file__).parent
 book = load_workbook(sys.argv[1], read_only=True, data_only=True)
@@ -50,8 +51,9 @@ for p in products:
     if p["name"] in {"Shipping and Handling","In-store Pickup","Online Product","Gift card","Delivery Fee"}:
         report.append("- "+p["name"])
         continue
+    p["categories"] = public_categories(p)
     if not p["categories"]:
-        p["categories"] = ["Other"]
+        continue
     if p["hidden"]:
         p["availability"] = "Check availability"
     del p["hidden"]
@@ -71,12 +73,12 @@ for title, items in [
     ("Other — no category assigned", [p["name"] for p in menu if "Other" in p["categories"]]),
     ("Hidden in Clover — included for review with availability notice", [p["name"] for p in menu if "availability" in p]),
     ("Prices from linked groups", [p["name"]+" — "+", ".join(f"{k} ${v:.2f}" for k,v in p["sizes"].items()) for p in menu if "sizes" in p]),
-    ("Category counts including shared items", [f"{k} ({len(v)})" for k,v in categories.items()])]:
+    ("Category counts including shared items", [f"{k} ({sum(k in p['categories'] for p in menu)})" for k in [*categories,"Other"] if k != "Food Truck"])]:
     report.extend(["","## "+title,""]+["- "+s for s in items])
 report.extend(["","## Confirm before launch","",
 "All fixed products have a positive base or linked price. Honey Henny Wings links to optional Honey Henny despite a zero parent. Confirm these as size prices. Honey Henny Wing Meal links to Honey Henny Wings. Unlinked Wing Size and Wing Meal Size groups have conflicting amounts and were ignored. Can Beer has no linked group. Substitution and Extra Plate are fixed entries retained for review.",
 "","Required counts use the quantity columns. No-charge choices are listed without amounts. Combo and other additional charges remain separate from base prices."])
-data = dict(categories=[*categories,"Other"], groups={k:groups[k] for k in sorted(used)}, items=menu)
+data = dict(categories=[k for k in [*categories,"Other"] if k != "Food Truck"], groups={k:groups[k] for k in sorted(used)}, items=menu)
 (root/"site/menu.json").write_text(json.dumps(data,indent=2,ensure_ascii=False),encoding="utf8")
 (root/"MENU-DATA-VALIDATION.md").write_text("\n".join(report)+"\n",encoding="utf8")
 print(len(menu), "products",sum("sizes" in p for p in menu),"with sizes")

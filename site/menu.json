@@ -9,7 +9,6 @@
     "BEVERAGES",
     "ALCOHOL",
     "SPECIALS",
-    "Food Truck",
     "Catering",
     "Seasonal products",
     "Desert",
@@ -639,7 +638,7 @@
       "name": "Mint Tea",
       "price": 2.18,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -991,14 +990,6 @@
       "groups": []
     },
     {
-      "name": "Chicken Meal Food Truck",
-      "price": 15.0,
-      "categories": [
-        "Food Truck"
-      ],
-      "groups": []
-    },
-    {
       "name": "Mixed Meal Wings",
       "price": 4.16,
       "categories": [
@@ -1047,7 +1038,6 @@
       "name": "Coco Bread",
       "price": 4.2,
       "categories": [
-        "Food Truck",
         "SIDES"
       ],
       "groups": [
@@ -1153,14 +1143,6 @@
       "groups": [
         "Combo"
       ]
-    },
-    {
-      "name": "Oxtail/Goat",
-      "price": 22.0,
-      "categories": [
-        "Food Truck"
-      ],
-      "groups": []
     },
     {
       "name": "Escovitch Wing Meal",
@@ -1280,7 +1262,6 @@
       "name": "Side Chicken",
       "price": 9.36,
       "categories": [
-        "Food Truck",
         "SIDES"
       ],
       "groups": [
@@ -1330,14 +1311,6 @@
       "price": 3.54,
       "categories": [
         "BEVERAGES"
-      ],
-      "groups": []
-    },
-    {
-      "name": "Sides",
-      "price": 4.67,
-      "categories": [
-        "Food Truck"
       ],
       "groups": []
     },
@@ -1399,14 +1372,6 @@
       "categories": [
         "CHICKEN",
         "SPECIALS"
-      ],
-      "groups": []
-    },
-    {
-      "name": "Soda/Water",
-      "price": 1.4,
-      "categories": [
-        "Food Truck"
       ],
       "groups": []
     },
@@ -1978,7 +1943,7 @@
       "name": "Uncle Waithley's Ginger Beer",
       "price": 4.16,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2033,7 +1998,7 @@
       "name": "Fountain Soda Small",
       "price": 1.89,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2041,7 +2006,7 @@
       "name": "Fountain Soda Large",
       "price": 2.99,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2077,14 +2042,6 @@
     {
       "name": "Overproof Rum",
       "price": 9.35,
-      "categories": [
-        "Other"
-      ],
-      "groups": []
-    },
-    {
-      "name": "Food Truck Chicken",
-      "price": 15.6,
       "categories": [
         "Other"
       ],
@@ -2178,7 +2135,7 @@
       "name": "Tropical Delight Juice",
       "price": 2.08,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2263,7 +2220,7 @@
       "name": "Gatorade Small",
       "price": 1.5,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2271,7 +2228,7 @@
       "name": "Lemonade Medium",
       "price": 3.0,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2279,7 +2236,7 @@
       "name": "JelliMon 100% Coconut Water",
       "price": 4.75,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2330,7 +2287,7 @@
       "name": "Can Coconut Water",
       "price": 2.65,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2354,7 +2311,7 @@
       "name": "Drinks Refill 32 Oz",
       "price": 1.99,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2362,7 +2319,7 @@
       "name": "Drinks Refill 16 Oz",
       "price": 1.19,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2370,7 +2327,7 @@
       "name": "Drinks Refill 12 Oz",
       "price": 0.79,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2378,7 +2335,7 @@
       "name": "100% Pure Cane Juice",
       "price": 10.0,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     },
@@ -2451,14 +2408,6 @@
       "groups": []
     },
     {
-      "name": "Fruit Juices",
-      "price": 2.8,
-      "categories": [
-        "Food Truck"
-      ],
-      "groups": []
-    },
-    {
       "name": "1/3 Pan Callaloo",
       "price": 22.5,
       "categories": [
@@ -2486,7 +2435,7 @@
       "name": "1/3 Pan Wings",
       "price": 30.0,
       "categories": [
-        "Other"
+        "Catering"
       ],
       "groups": []
     },
@@ -2512,7 +2461,7 @@
       "name": "Sour Sop Tea",
       "price": 2.99,
       "categories": [
-        "Other"
+        "BEVERAGES"
       ],
       "groups": []
     }

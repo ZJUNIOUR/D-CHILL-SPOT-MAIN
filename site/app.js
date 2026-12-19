@@ -37,16 +37,26 @@ for (const [name, file] of Object.entries(pictures)) {
 
 function renderItem(section, item) {
   const card = append(section,'article')
-  const heading = append(card,'div','','row')
+  const photo = menuPhotos[item.name]
+  if (photo) {
+    const image = append(card,'img','','dish-photo')
+    image.alt = ''
+    image.loading = 'lazy'
+    image.decoding = 'async'
+    image.onerror = () => image.remove()
+    image.src = 'images/menu/'+photo
+  }
+  const info = append(card,'div','','dish-info')
+  const heading = append(info,'div','','row')
   append(heading,'h3',item.name)
   if (item.price) append(heading,'strong',money(item.price))
-  if (item.description) append(card,'p',item.description)
+  if (item.description) append(info,'p',item.description)
   for (const [size,price] of Object.entries(item.sizes || {})) {
-    const row = append(card,'div','','row')
+    const row = append(info,'div','','row')
     append(row,'span',size)
     append(row,'strong',money(price))
   }
-  if (item.availability) append(card,'small',item.availability)
+  if (item.availability) append(info,'small',item.availability)
   if (!item.groups.length) return
   const details = append(card,'details')
   append(details,'summary','View options')
