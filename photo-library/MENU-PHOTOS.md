@@ -4,7 +4,7 @@
 
 ## New photographs
 
-See the Photo credits disclosure below the menu for attribution and license links. Sources are Wikimedia Commons and Flickr. Files were resized and converted to WebP. Each retains its source license.
+The collapsed Photo credits section lists the 21 CC BY and CC BY-SA photos. CC0 and Unsplash sources remain in this register. Sources are Wikimedia Commons and Flickr. Files were resized and converted to WebP. Each retains its source license.
 
 - [jerk-quarter.webp](../site/images/menu/jerk-quarter.webp) — [BBQJerk Chicken.jpg](https://commons.wikimedia.org/wiki/File:BBQJerk_Chicken.jpg) by OUTography.com from Gilbert, AZ, USA · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
 - [chicken-pieces.webp](../site/images/menu/chicken-pieces.webp) — [Jamaican fricassee chicken.jpg](https://commons.wikimedia.org/wiki/File:Jamaican_fricassee_chicken.jpg) by Xaymacan · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
