@@ -14,6 +14,8 @@ Open [the homepage](http://127.0.0.1:8080/) or [the menu](http://127.0.0.1:8080/
 
 ## Deployment
 
+For the existing Render Web Service, use the repository root, build command `yarn` and start command `yarn start`. The Node server uses Render's `PORT` and serves only `site/`. To test locally with Node 24 or newer, run `node server.mjs` and open http://localhost:10000/.
+
 Review MENU-DATA-VALIDATION.md with the restaurant first, especially hidden products and Honey Henny prices. Publish only the contents of site/ to an HTTPS static host with index.html as the default document. No rewrite rules are needed. Keep the export and reports private. Set menu.json to revalidate on each visit. Use the published address ending in /#menu for the table QR code. Scan a proof on a phone before printing.
 
 ## Maintenance

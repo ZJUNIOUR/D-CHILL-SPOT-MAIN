@@ -1,0 +1,7 @@
+{
+  "name": "d-chill-spot",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
