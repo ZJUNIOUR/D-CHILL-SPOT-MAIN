@@ -35,6 +35,7 @@ const menuPhotos = {
   "Jerk Chicken Meal": "jerk-chicken-meal.jpg",
   "Jerk Chicken Sandwich": "jerk-chicken-sandwich.jpg",
   "Jerk Chicken Wrap": "jerk-chicken-wrap.jpg",
+  "Jerk Shrimp Wrap": "jerk-shrimp-wrap.png",
   "Jerk Wing Meal": "jerk-wing-meal.jpg",
   "Jerk WINGS": "jerk-wing-meal.jpg",
   "2PC whiting meal (Fried)": "2pc-whiting-meal.png",

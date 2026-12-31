@@ -1,6 +1,8 @@
 # Local menu photography
 
-244 items, 148 previously mapped, 18 additions this pass, 166 now illustrated, 78 gaps. 32 web photos across both passes.
+244 items, 167 illustrated, 77 gaps. 32 web photos across both passes.
+
+The user supplied [Jerk Shrimp Wrap](../site/images/menu/jerk-shrimp-wrap.png) for the menu.
 
 ## New photographs
 
@@ -149,7 +151,6 @@ No sufficiently reliable match available, or no product to depict.
 - Jamaican Flu Bomb
 - Cheesy Jerk Chicken Bowl
 - Strawberry Hennessy
-- Jerk Shrimp Wrap
 - Uncle Waithley's Ginger Beer
 - BAK Sodas
 - Fried Chicken Salad
