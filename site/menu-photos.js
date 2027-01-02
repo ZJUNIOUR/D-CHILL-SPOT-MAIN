@@ -36,7 +36,7 @@ const menuPhotos = {
   "Jerk Chicken Sandwich": "jerk-chicken-sandwich.jpg",
   "Jerk Chicken Wrap": "jerk-chicken-wrap.jpg",
   "Jerk Shrimp Wrap": "jerk-shrimp-wrap.png",
-  "Jerk Wing Meal": "jerk-wing-meal.jpg",
+  "Jerk Wing Meal": "jerk-chicken-wing-meal.jpg",
   "Jerk WINGS": "jerk-wing-meal.jpg",
   "2PC whiting meal (Fried)": "2pc-whiting-meal.png",
   "Ackee & Saltfish Meal": "ackee-saltfish-meal.png",
@@ -167,5 +167,17 @@ const menuPhotos = {
   "Casamigos": "tequila-shot.webp",
   "Don Julio": "tequila-shot.webp",
   "TEREMANA": "tequila-shot.webp",
-  "Lunazul": "tequila-shot.webp"
+  "Lunazul": "tequila-shot.webp",
+  "Ackee Loaf": "ackee-loaf.jpg",
+  "Boom": "boom.jpg",
+  "Callaloo Sandwich": "callaloo-sandwich.jpg",
+  "Callaloo Wrap": "callaloo-wrap.jpg",
+  "Fried Chicken Salad": "fried-chicken-salad.jpg",
+  "Rasta Pasta Full Pan": "rasta-pasta-full-pan.jpg",
+  "Yuca": "yuca.jpg",
+  "Sour Sop Tea": "soursop-tea.jpg",
+  "1/2 Pan Pumpkin Rice": "pumpkin-rice.jpg",
+  "Full Pan Pumpkin Rice": "pumpkin-rice.jpg",
+  "1/2 Pan Callaloo Rice": "callaloo-rice.jpg",
+  "Full Pan Callaloo Rice": "callaloo-rice.jpg"
 }

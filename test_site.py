@@ -41,7 +41,7 @@ def check_headers(base):
 
 import json
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 data = json.loads(Path('site/menu.json').read_text(encoding='utf8'))
 errors = []
@@ -104,7 +104,7 @@ with local_server() as base, sync_playwright() as pw:
         for link in p.locator('#photos a').all():
             p.click('nav a:first-child')
             link.click()
-            assert p.input_value('select')==link.get_attribute('href').split('/')[1]
+            expect(p.locator('select')).to_have_value(link.get_attribute('href').split('/')[1])
         p.click('.brand')
         p.click('.preview .row a')
         p.wait_for_selector('article')

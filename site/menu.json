@@ -1307,14 +1307,6 @@
       "groups": []
     },
     {
-      "name": "Tru Juice",
-      "price": 3.54,
-      "categories": [
-        "BEVERAGES"
-      ],
-      "groups": []
-    },
-    {
       "name": "Hipnotiq",
       "price": 5.41,
       "categories": [
@@ -1988,14 +1980,6 @@
       "groups": []
     },
     {
-      "name": "BAK Sodas",
-      "price": 2.0,
-      "categories": [
-        "BEVERAGES"
-      ],
-      "groups": []
-    },
-    {
       "name": "Fountain Soda Small",
       "price": 1.89,
       "categories": [
@@ -2242,14 +2226,6 @@
       "groups": []
     },
     {
-      "name": "SplashJuice Drink",
-      "price": 2.35,
-      "categories": [
-        "BEVERAGES"
-      ],
-      "groups": []
-    },
-    {
       "name": "Mini Juice",
       "price": 1.64,
       "categories": [
@@ -2297,14 +2273,6 @@
       "price": 5.5,
       "categories": [
         "Other"
-      ],
-      "groups": []
-    },
-    {
-      "name": "Special 12 Oz Drink",
-      "price": 0.99,
-      "categories": [
-        "BEVERAGES"
       ],
       "groups": []
     },

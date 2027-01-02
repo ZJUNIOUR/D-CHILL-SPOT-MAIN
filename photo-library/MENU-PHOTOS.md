@@ -1,6 +1,6 @@
 # Local menu photography
 
-244 items, 168 illustrated, 76 gaps. 32 web photos across both passes.
+240 items, 180 illustrated, 60 gaps. 32 web photos across both passes.
 
 The user supplied [Jerk Shrimp Wrap](../site/images/menu/jerk-shrimp-wrap.png) and [Okra & Saltfish](../site/images/menu/okra-saltfish.png) for the menu.
 
@@ -97,6 +97,22 @@ These six [Unsplash License](https://unsplash.com/license) photos are representa
 - [clear-spirit.webp](../site/images/menu/clear-spirit.webp) — [Janis Straume](https://unsplash.com/photos/clear-shot-glass-on-table-QDxIJenG7FA) · Grey Goose, Ciroc, Tito, Absolut, Burnetts, Smirnoff
 - [tequila-shot.webp](../site/images/menu/tequila-shot.webp) — [Pedro Vit](https://unsplash.com/photos/clear-drinking-glass-with-water-irm8XiUjsSg) · Jose Cuervo, Patron, 1800, Casamigos, Don Julio, TEREMANA, Lunazul
 
+## Supplied Instagram photos
+
+- [Ackee Loaf](../site/images/menu/ackee-loaf.jpg)
+- [Boom](../site/images/menu/boom.jpg)
+- [Callaloo Sandwich](../site/images/menu/callaloo-sandwich.jpg)
+- [Callaloo Wrap](../site/images/menu/callaloo-wrap.jpg)
+- [Fried Chicken Salad](../site/images/menu/fried-chicken-salad.jpg)
+- [Rasta Pasta Full Pan](../site/images/menu/rasta-pasta-full-pan.jpg)
+- [Yuca](../site/images/menu/yuca.jpg)
+- [Jerk Wing Meal](../site/images/menu/jerk-chicken-wing-meal.jpg)
+- [Sour Sop Tea](../site/images/menu/soursop-tea.jpg)
+- [1/2 Pan Pumpkin Rice](../site/images/menu/pumpkin-rice.jpg)
+- [Full Pan Pumpkin Rice](../site/images/menu/pumpkin-rice.jpg)
+- [1/2 Pan Callaloo Rice](../site/images/menu/callaloo-rice.jpg)
+- [Full Pan Callaloo Rice](../site/images/menu/callaloo-rice.jpg)
+
 ## Remaining gaps
 
 No sufficiently reliable match available, or no product to depict.
@@ -125,7 +141,6 @@ No sufficiently reliable match available, or no product to depict.
 - Rum cream
 - Hennessey VSOP
 - Malibu
-- Tru Juice
 - Hipnotiq
 - DEWARS
 - SPECIALTY TS
@@ -141,39 +156,24 @@ No sufficiently reliable match available, or no product to depict.
 - Roots MAGNUM
 - DEWARS 12
 - Remi Martin
-- Boom
 - Island Sunset
 - Passion and Pain
 - Extra Plate
 - Rum Milkshake
-- Callaloo Wrap
-- Callaloo Sandwich
-- Ackee Loaf
 - Seagrams Escape/ Smirnoff
 - Jamaican Flu Bomb
 - Cheesy Jerk Chicken Bowl
 - Strawberry Hennessy
 - Uncle Waithley's Ginger Beer
-- BAK Sodas
-- Fried Chicken Salad
 - TS Rum Punch
 - Overproof Rum
 - SUPA NATURAL DETOX
 - Island Box (Jerk Chicken, Fries, Festival, Ripe Plantain)
-- Yuca
-- Rasta Pasta Full Pan
 - Jamaican Seamoss
-- SplashJuice Drink
 - Can Beer
 - Chef Special Slice Fish/Kingfish
 - Red Stripe Flavored Beer
-- Special 12 Oz Drink
 - Drinks Refill 32 Oz
 - Drinks Refill 16 Oz
 - Drinks Refill 12 Oz
 - Ginger, Turmeric, Lemon, Honey Shot
-- 1/2 Pan Pumpkin Rice
-- 1/2 Pan Callaloo Rice
-- Full Pan Callaloo Rice
-- Full Pan Pumpkin Rice
-- Sour Sop Tea

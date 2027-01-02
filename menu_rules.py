@@ -16,6 +16,9 @@ def public_categories(item):
         return ["BEVERAGES"]
     if name == "1/3 Pan Wings":
         return ["Catering"]
-    if name in {"Food Truck Chicken", "Chicken Meal Food Truck"}:
+    if name in {
+        "Food Truck Chicken", "Chicken Meal Food Truck",
+        "Tru Juice", "BAK Sodas", "SplashJuice Drink", "Special 12 Oz Drink",
+    }:
         return []
     return [c for c in (item["categories"] or ["Other"]) if c != "Food Truck"]
