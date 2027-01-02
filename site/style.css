@@ -9,6 +9,8 @@ body,input,select,article{transition:background-color .25s,color .25s}
 a{color:inherit;text-decoration:none}
 button,select{cursor:pointer}
 header{border-bottom:1px solid var(--line)}
+footer{padding:18px 16px;background:#103f30;color:#fcf8ee;text-align:center;font-size:.875rem}
+footer strong{display:inline-block;color:var(--gold)}
 header .row{height:100px}
 
 .brand img{width:100px;height:96px;object-fit:contain}
