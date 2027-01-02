@@ -40,6 +40,7 @@ const menuPhotos = {
   "Jerk WINGS": "jerk-wing-meal.jpg",
   "2PC whiting meal (Fried)": "2pc-whiting-meal.png",
   "Ackee & Saltfish Meal": "ackee-saltfish-meal.png",
+  "Okra & Saltfish": "okra-saltfish.png",
   "Parrot Meal": "parrot-meal.png",
   "Shrimp & Scallop Meal": "shrimp-scallop-meal.png",
   "Shrimp Fusion Plate": "shrimp-fusion-plate.jpg",

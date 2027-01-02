@@ -1,8 +1,8 @@
 # Local menu photography
 
-244 items, 167 illustrated, 77 gaps. 32 web photos across both passes.
+244 items, 168 illustrated, 76 gaps. 32 web photos across both passes.
 
-The user supplied [Jerk Shrimp Wrap](../site/images/menu/jerk-shrimp-wrap.png) for the menu.
+The user supplied [Jerk Shrimp Wrap](../site/images/menu/jerk-shrimp-wrap.png) and [Okra & Saltfish](../site/images/menu/okra-saltfish.png) for the menu.
 
 ## New photographs
 
@@ -156,7 +156,6 @@ No sufficiently reliable match available, or no product to depict.
 - Fried Chicken Salad
 - TS Rum Punch
 - Overproof Rum
-- Okra & Saltfish
 - SUPA NATURAL DETOX
 - Island Box (Jerk Chicken, Fries, Festival, Ripe Plantain)
 - Yuca
