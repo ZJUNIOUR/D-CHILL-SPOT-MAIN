@@ -4,11 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>D Chill Spot • Jamaican Cuisine</title>
-<script>
-let preference
-try { preference = localStorage.theme } catch {}
-document.documentElement.dataset.theme = preference || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
-</script>
+<script src="theme.js"></script>
 <link rel="stylesheet" href="style.css?v=favorites-1">
 <link rel="icon" href="images/d-chill-spot.png">
 <script defer src="menu-photos.js?v=photos-5"></script>

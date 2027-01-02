@@ -1,8 +1,43 @@
-ï»¿from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
-from threading import Thread
-from functools import partial
-server = ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory='site'))
-Thread(target=server.serve_forever,daemon=True).start()
+import os
+import subprocess
+from contextlib import contextmanager
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
+
+
+@contextmanager
+def local_server():
+    env = dict(os.environ, PORT='0', BIND_ADDRESS='127.0.0.1')
+    with subprocess.Popen(['node','server.mjs'], env=env, stdout=subprocess.PIPE, text=True) as proc:
+        try:
+            port = int(proc.stdout.readline().split()[-1])
+            yield f'http://127.0.0.1:{port}/'
+        finally:
+            proc.terminate()
+
+
+def check_headers(base):
+    for path, method, code in [('', 'GET', 200), ('menu.json','HEAD',200),
+                               ('missing-test-page','GET',404), ('','POST',405)]:
+        try:
+            response = urlopen(Request(base+path, method=method), timeout=5)
+        except HTTPError as error:
+            response = error
+        with response:
+            assert response.status == code
+            h = response.headers
+            assert h['X-Frame-Options'] == 'DENY'
+            assert h['X-Content-Type-Options'] == 'nosniff'
+            assert h['Referrer-Policy'] == 'no-referrer'
+            assert h['Permissions-Policy'] == 'camera=(), microphone=(), geolocation=()'
+            policy = h['Content-Security-Policy'].split('; ')
+            for directive in ["default-src 'none'", "script-src 'self'", "frame-ancestors 'none'", "base-uri 'none'", "form-action 'none'"]:
+                assert directive in policy
+            assert 'Set-Cookie' not in h and 'Access-Control-Allow-Origin' not in h
+            if method == 'HEAD':
+                assert response.read() == b'' and h.get_content_type() == 'application/json'
+    print('Response checks passed')
+
 
 import json
 from pathlib import Path
@@ -10,16 +45,19 @@ from playwright.sync_api import sync_playwright
 
 data = json.loads(Path('site/menu.json').read_text(encoding='utf8'))
 errors = []
-with sync_playwright() as pw:
+with local_server() as base, sync_playwright() as pw:
+    check_headers(base)
     browser = pw.chromium.launch(channel='chrome')
     for width in (390, 1440, 768, 320):
         p = browser.new_page(viewport=dict(width=width,height=850),color_scheme='light')
         p.set_default_timeout(3500)
         p.on('pageerror',lambda e:errors.append(str(e)))
         p.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
-        p.goto(f'http://127.0.0.1:{server.server_port}/')
+        p.goto(base)
+        p.wait_for_selector('.picks a')
         assert p.evaluate('Array.from(document.images).every(i=>i.naturalWidth>0)')
-        p.screenshot(path=f'preview{width}.jpg')
+        if os.getenv('SAVE_PREVIEWS'):
+            p.screenshot(path=f'preview{width}.jpg')
         def fits():
             assert p.evaluate('document.documentElement.scrollWidth<=innerWidth'), width
         fits()

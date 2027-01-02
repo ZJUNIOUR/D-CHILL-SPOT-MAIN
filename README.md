@@ -35,7 +35,7 @@ Replace temporary images in site/images using the same filenames. Use a wide 2:1
 
 ## Browser tests
 
-With Google Chrome installed, run from the project root. The test starts its own temporary loopback server and saves four homepage screenshots.
+With Node 24 or newer and Google Chrome installed, run from the project root. The test starts the Node server on a temporary loopback port and checks response policies and menu behavior. Set `SAVE_PREVIEWS=1` to save four homepage screenshots.
 
 ```sh
 python -m pip install playwright

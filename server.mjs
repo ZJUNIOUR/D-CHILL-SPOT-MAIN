@@ -23,6 +23,15 @@ for (const entry of readdirSync(root, { recursive: true, withFileTypes: true }))
 }
 
 const server = createServer((req, res) => {
+  res.setHeader('Content-Security-Policy', [
+    "default-src 'none'", "script-src 'self'", "style-src 'self'",
+    "img-src 'self'", "connect-src 'self'", "base-uri 'none'",
+    "form-action 'none'", "frame-ancestors 'none'"
+  ].join('; '))
+  res.setHeader('X-Content-Type-Options', 'nosniff')
+  res.setHeader('X-Frame-Options', 'DENY')
+  res.setHeader('Referrer-Policy', 'no-referrer')
+  res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()')
   if (!['GET', 'HEAD'].includes(req.method)) {
     return res.writeHead(405, { Allow: 'GET, HEAD' }).end()
   }
@@ -38,6 +47,6 @@ const server = createServer((req, res) => {
   stream.pipe(res)
 })
 
-server.listen(Number(process.env.PORT || 10000), '0.0.0.0', () => {
+server.listen(Number(process.env.PORT || 10000), process.env.BIND_ADDRESS || '0.0.0.0', () => {
   console.log('Serving D Chill Spot on port', server.address().port)
 })
