@@ -9,10 +9,10 @@ let preference
 try { preference = localStorage.theme } catch {}
 document.documentElement.dataset.theme = preference || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
 </script>
-<link rel="stylesheet" href="style.css?v=photos-6">
+<link rel="stylesheet" href="style.css?v=favorites-1">
 <link rel="icon" href="images/d-chill-spot.png">
 <script defer src="menu-photos.js?v=photos-5"></script>
-<script defer src="app.js?v=photos-3"></script>
+<script defer src="app.js?v=favorites-2"></script>
 </head>
 <body>
 <header><div class="wrap row">
@@ -31,6 +31,10 @@ document.documentElement.dataset.theme = preference || (matchMedia('(prefers-col
 <p>From smoky jerk chicken to slow-cooked oxtail, enjoy a taste of Jamaica at our table.</p>
 <a class="cta" href="#menu">View our menu <span class="arrow"></span></a>
 </div></section>
+<section id="favorites" hidden>
+<h2>Customer favorites</h2>
+<div class="picks"></div>
+</section>
 <section class="wrap preview">
 <div class="row"><h2>Explore the menu</h2><a href="#menu">Full menu <span class="arrow"></span></a></div>
 <div id="photos"></div>

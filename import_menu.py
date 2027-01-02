@@ -66,6 +66,8 @@ for p in products:
     else:
         assert p["price"] > 0
     used.update(p["groups"])
+    if p["name"] == "Everyting Mi Want (LARGE)":
+        p.setdefault("description", "Brown stew chicken, curry chicken, oxtail, curry goat and jerk chicken on one plate.")
     menu.append(p)
 
 assert len(set(p["name"] for p in menu)) == len(menu)

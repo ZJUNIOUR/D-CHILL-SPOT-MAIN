@@ -4,6 +4,11 @@ const theme = $('#theme')
 const search = $('input')
 const category = $('select')
 const results = $('#results')
+const favorites = $('#favorites')
+const platter = 'Everyting Mi Want (LARGE)'
+const favoriteNames = ['Jerk Chicken Meal', 'OXTAIL', 'Curry Goat', 'Snapper Meal', 'Shrimp Meal', platter]
+const favoriteLabels = new Map([['Shrimp Meal', 'Jerk Shrimp'], [platter, 'Everything Mi Want']])
+const jerkShrimpPhoto = 'jerk-shrimp.png'
 const pictures = {CHICKEN:'chicken', BEEF:'beef', Fish:'fish', BEVERAGES:'beverages'}
 const label = name => name === name.toUpperCase() ? name[0]+name.slice(1).toLowerCase() : name
 const money = price => '$'+price.toFixed(2)
@@ -35,9 +40,33 @@ for (const [name, file] of Object.entries(pictures)) {
   append(link,'span','','arrow')
 }
 
+function buildFavorites() {
+  for (const name of favoriteNames) {
+    const item = menu.items.find(entry => entry.name === name)
+    if (!item || item.availability) continue
+    const link = append($('.picks'),'a')
+    link.href = '#menu/item/'+encodeURIComponent(name)
+    const preview = append(link,'div','','pick-photo')
+    const dishes = name === platter
+      ? ['HOMESTYLE Brown Stew Chicken Meal','Curry Chicken Meal','OXTAIL','Curry Goat','Jerk Chicken Meal']
+      : [name]
+    for (const dish of dishes) {
+      if (!menuPhotos[dish]) continue
+      const photo = append(preview,'img')
+      photo.alt = ''
+      photo.src = 'images/menu/'+(dish === 'Shrimp Meal' ? jerkShrimpPhoto : menuPhotos[dish])
+    }
+    const caption = append(link,'span')
+    append(caption,'b',favoriteLabels.get(name) || label(name))
+    append(caption,'small',item.price ? money(item.price) :
+      'From '+money(Math.min(...Object.values(item.sizes))))
+  }
+}
+
 function renderItem(section, item) {
   const card = append(section,'article')
-  const photo = menuPhotos[item.name]
+  const jerkShrimp = item.name === 'Shrimp Meal' && location.hash === '#menu/item/Shrimp%20Meal'
+  const photo = jerkShrimp ? jerkShrimpPhoto : menuPhotos[item.name]
   if (photo) {
     const image = append(card,'img','','dish-photo')
     image.alt = ''
@@ -51,6 +80,9 @@ function renderItem(section, item) {
   append(heading,'h3',item.name)
   if (item.price) append(heading,'strong',money(item.price))
   if (item.description) append(info,'p',item.description)
+  if (jerkShrimp) {
+    append(info,'p','For jerk shrimp, choose Jerk under Shrimp Type.')
+  }
   for (const [size,price] of Object.entries(item.sizes || {})) {
     const row = append(info,'div','','row')
     append(row,'span',size)
@@ -74,9 +106,11 @@ function renderItem(section, item) {
 function render() {
   if (!menu) return
   const query = normalize(search.value)
+  favorites.hidden = Boolean(query || category.value || !$('.picks').childElementCount)
   const matches = menu.items.filter(item =>
+    (!location.hash.startsWith('#menu/item/') || !query || item.name === search.value) &&
     (!category.value || item.categories.includes(category.value)) &&
-    normalize([item.name,item.description,...item.categories].join(' ')).includes(query))
+    normalize([item.name,favoriteLabels.get(item.name),item.description,...item.categories].join(' ')).includes(query))
   results.replaceChildren()
   $('#status').textContent = matches.length ?
     matches.length+(matches.length === 1 ? ' item' : ' items') :
@@ -95,7 +129,7 @@ function render() {
 }
 
 function route() {
-  const [path, key] = location.hash.split('/')
+  const [path, key, dish] = location.hash.split('/')
   const active = path === '#menu'
   $('#landing').hidden = active
   $('#catalog').hidden = !active
@@ -104,8 +138,10 @@ function route() {
     if (link.hash === (active ? '#menu' : '#home')) link.setAttribute('aria-current','page')
     else link.removeAttribute('aria-current')
   })
+  $(active ? '#status' : '.preview').before(favorites)
+  favorites.hidden = !$('.picks').childElementCount
   if (active) {
-    search.value = ''
+    search.value = key === 'item' ? favoriteNames.find(name => encodeURIComponent(name) === dish) || '' : ''
     category.value = menu?.categories.find(name => encodeURIComponent(name) === key) || ''
     render()
     $('#catalog h1').focus({preventScroll:true})
@@ -119,6 +155,7 @@ category.onchange = () => {
   window.scrollTo({top:0,behavior:'instant'})
 }
 search.oninput = () => {
+  if (location.hash.startsWith('#menu/item/')) history.replaceState(null,'','#menu')
   render()
   window.scrollTo({top:0,behavior:'instant'})
 }
@@ -129,8 +166,9 @@ $('nav a[href="#menu"]').onclick = () => {
 route()
 fetch('menu.json').then(response => response.json()).then(data => {
   menu = data
+  buildFavorites()
   for (const name of menu.categories) category.add(new Option(label(name),name))
-  if (location.hash.startsWith('#menu')) route()
+  route()
 }).catch(() => {
   $('#status').textContent = 'The menu could not load. Please refresh the page.'
 })

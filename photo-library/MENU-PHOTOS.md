@@ -6,6 +6,8 @@ The user supplied [Jerk Shrimp Wrap](../site/images/menu/jerk-shrimp-wrap.png) a
 
 ## New photographs
 
+The user supplied [Jerk Shrimp](../site/images/menu/jerk-shrimp.png) for the favorite and its linked Shrimp Meal view.
+
 The collapsed Photo credits section lists the 21 CC BY and CC BY-SA photos. CC0 and Unsplash sources remain in this register. Sources are Wikimedia Commons and Flickr. Files were resized and converted to WebP. Each retains its source license.
 
 - [jerk-quarter.webp](../site/images/menu/jerk-quarter.webp) — [BBQJerk Chicken.jpg](https://commons.wikimedia.org/wiki/File:BBQJerk_Chicken.jpg) by OUTography.com from Gilbert, AZ, USA · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
